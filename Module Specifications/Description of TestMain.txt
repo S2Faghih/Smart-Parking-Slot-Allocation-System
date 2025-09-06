@@ -1,0 +1,7 @@
+UCF file
+
+The UCF (User Constraints File) for the FPGA is used to specify:
+
+* The switches and buttons
+* The LEDs
+* The outputs of the 7-segment digits

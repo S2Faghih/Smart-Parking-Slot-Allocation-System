@@ -1,0 +1,14 @@
+We have 2 blinking LEDs:
+
+* Door-opening LED: blinks to indicate the parking door is opening.
+* Parking-full LED: blinks to indicate that the parking lot is full.
+
+Door-opening LED:
+This LED is activated when there is at least one unoccupied parking slot and a car intends to enter,
+or when a car in the parking lot intends to leave.
+When triggered, the LED blinks 10 times over 20 seconds.
+After that, no blinking occurs until a car intends to enter or exit the parking lot.
+
+Parking-full LED:
+This LED is activated when the parking lot is full and a car intends to enter.
+Since the parking lot is full, the LED blinks 3 times with a 1-second interval

@@ -1,0 +1,7 @@
+We needed different frequencies for different modules, so we used separate frequency dividers:
+
+
+Digit Multiplexer: 500 Hz
+Blinking LED for door opening: 2 Hz
+Blinking LED for occupied parking: 1 Hz
+FSM: 1 Hz

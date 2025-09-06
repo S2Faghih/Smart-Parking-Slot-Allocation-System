@@ -1,0 +1,6 @@
+FSM:
+
+Designed based on a Moore machine.
+
+* Contains 16 states
+* In this design, the output depends on the current state of the system

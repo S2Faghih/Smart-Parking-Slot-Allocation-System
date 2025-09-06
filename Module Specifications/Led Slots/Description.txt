@@ -1,0 +1,7 @@
+Modules for indicating whether parking slots are occupied or unoccupied.
+
+
+If the light is on, the slot is unoccupied.
+If the light is off, the slot is occupied.
+
+We have 4 slots, so there will be 4 lights

@@ -1,0 +1,9 @@
+the parking lot has a 4-digit 7-segment display:
+
+* The two left digits show the number of available parking spaces.
+* The two right digits indicate the best parking spot for the driver upon entry
+
+In this module, these four digits are scanned continuously.
+For any current state, the numbers for available capacity and best slot corresponding to that state are sent to the four digits, and the segments of each digit are activated accordingly.
+
+When the current state changes, the digits are updated, and their outputs change according to the new state
